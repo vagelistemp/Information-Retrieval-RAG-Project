@@ -4,3 +4,27 @@ __pycache__/
 .index/
 *.egg-info/
 .pytest_cache/
+
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+
+# system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.log
+
+# Python
+venv/
+.ipynb_checkpoints/
+build/
+dist/
